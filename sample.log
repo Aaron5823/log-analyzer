@@ -1,0 +1,8 @@
+2026-08-10 10:01:03 INFO Server started
+2026-08-10 10:02:15 WARN High memory usage detected
+2026-08-10 10:02:45 ERROR Database connection timeout
+2026-08-10 10:03:01 ERROR Failed to authenticate user
+2026-08-10 10:03:30 INFO Request processed successfully
+2026-08-10 10:04:12 WARN Disk space below 15%
+2026-08-10 10:05:00 INFO Scheduled backup completed
+2026-08-10 10:05:44 ERROR Unhandled exception in worker thread
